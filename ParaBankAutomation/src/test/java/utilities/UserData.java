@@ -1,0 +1,7 @@
+package utilities;
+
+public class UserData {
+
+    public static String username;
+    public static String password;
+}
